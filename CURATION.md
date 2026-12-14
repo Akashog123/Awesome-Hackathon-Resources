@@ -51,6 +51,12 @@ Re-check the list every quarter:
 
 ## Evaluation log
 
+### 2026-12-14 · Pitch & Demo submission
+
+| Resource | Speed | Cost | Demo | Maturity | Fit | Total | Decision | Note |
+|----------|:-:|:-:|:-:|:-:|:-:|:-:|---|---|
+| [Hackathon Project Listing Brief](https://creditable.vc/guide/hackathon-project-after-deadline) | 2 | 2 | 2 | 0 | 2 | 8 | Proposed → Pitch & Demo | Free Markdown sheet for a repeatable signed-out demo. Includes a worked task. No adoption evidence assumed. |
+
 ### 2026-11-15
 
 | Resource | Speed | Cost | Demo | Maturity | Fit | Total | Decision | Note |
@@ -909,6 +915,7 @@ Every README entry, scored 2026-11-15 (242 entries). S = Speed, C = Cost, D = De
 
 | Resource | S | C | D | M | F | Total |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
+| [Hackathon Project Listing Brief](https://creditable.vc/guide/hackathon-project-after-deadline) | 2 | 2 | 2 | 0 | 2 | 🟡 8 |
 | [ElevenLabs](https://elevenlabs.io) | 2 | 1 | 2 | 2 | 1 | 🟡 8 |
 | [Gamma](https://gamma.app/) | 2 | 1 | 2 | 2 | 1 | 🟡 8 |
 | [Google Slides](https://workspace.google.com/products/slides/) | 2 | 2 | 1 | 2 | 1 | 🟡 8 |

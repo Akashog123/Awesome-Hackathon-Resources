@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/resources-170-2f6bff?style=flat-square" alt="170 resources" />
+  <img src="https://img.shields.io/badge/resources-171-2f6bff?style=flat-square" alt="171 resources" />
   <img src="https://img.shields.io/badge/last%20reviewed-2026--11--15-71717a?style=flat-square" alt="Last reviewed 2026-11-15" />
   <a href="https://github.com/Akashog123/Awesome-Hackathon-Resources"><img src="https://img.shields.io/badge/%E2%AD%90-star%20if%20useful-f59e0b?style=flat-square" alt="Star if useful" /></a>
 </p>
@@ -274,6 +274,7 @@
 - **[ElevenLabs](https://elevenlabs.io)** 🟡 `8` - AI voiceover for demo videos when nobody on the team wants to narrate
 - **[Gamma](https://gamma.app/)** 🟡 `8` - Generates a pitch deck from a prompt or outline; free credits, exports to PPTX and Google Slides
 - **[Google Slides](https://workspace.google.com/products/slides/)** 🟡 `8` - Collaborative pitch deck the whole team can edit at once
+- **[Hackathon Project Listing Brief](https://creditable.vc/guide/hackathon-project-after-deadline)** 🟡 `8` - Write a demo task with sample inputs, an expected result and reset steps, then test the link while signed out
 - **[Kdenlive](https://kdenlive.org/)** 🟡 `8` - Professional-grade, open-source video editor
 - **[Loom](https://www.loom.com/)** 🟡 `8` - Quick screen and camera recordings with a shareable link; free plan allows 25 videos of up to 5 minutes
 
